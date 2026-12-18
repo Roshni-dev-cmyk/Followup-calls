@@ -469,6 +469,14 @@
       </div>
       <div class="card-body" data-template="feedback-msg"></div>
     </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div><div class="tag">if call not received(again after few days</div><div class="card-title">Message — tried reaching today</div></div>
+        <button class="copy-btn" onclick="copyCard(this)">Copy</button>
+      </div>
+      <div class="card-body" data-template="feedback-msg"></div>
+    </div>
   </div>
 
   <!-- 1-MONTH FEEDBACK -->
@@ -735,6 +743,23 @@ Thank you once again for your time. We look forward to having ${ph('studentName'
 We tried reaching you today regarding your child's trial class.
 Please let us know if you prefer a call back.
 Kindly do share your feedback or let us know if you have any questions regarding the recommended course or enrollment. We'd appreciate hearing from you soon.
+
+Warm regards,
+Team ${ph('company','SkoolOfCode')}`
+};
+
+   "feedback-msg": () =>
+`Dear Parent,
+
+Greetings from Team SkoolOfCode!
+
+We are following up regarding your child's trial class and would appreciate it if you could share your feedback on the session.
+
+We would also like to understand if there are any concerns or factors influencing your decision to proceed with the recommended course, whether related to the course fees, schedule, or any other aspect. Please feel free to share your thoughts with us, as this will help us understand your requirements better and assist you accordingly.
+
+If you would prefer to discuss this over a call, kindly let us know a convenient time, and we would be happy to connect with you.
+
+We look forward to hearing from you.
 
 Warm regards,
 Team ${ph('company','SkoolOfCode')}`
